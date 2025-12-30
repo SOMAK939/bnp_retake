@@ -1,0 +1,5 @@
+pandas
+openpyxl     # to read Excel
+lxml         # to read HTML
+sqlalchemy
+pymysql   # MySQL driver

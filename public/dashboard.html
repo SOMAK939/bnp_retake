@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Analytics Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>📊 Customer & Transaction Analytics Dashboard</h1>
+  </header>
+
+  <main>
+    <!-- Row 1 -->
+    <section class="chart-row">
+      <div class="chart-box">
+        <h2>Transaction Summary</h2>
+        <div id="summary"></div>
+      </div>
+      <div class="chart-box">
+        <h2>Transactions by Type</h2>
+        <canvas id="txnTypeChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Row 2 -->
+    <section class="chart-row">
+      <div class="chart-box">
+        <h2>Top Merchant Categories</h2>
+        <canvas id="categoryChart"></canvas>
+      </div>
+      <div class="chart-box">
+        <h2>Fraud Rate by Day of Week</h2>
+        <canvas id="fraudChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Row 3 -->
+    <section class="chart-row">
+      <div class="chart-box">
+        <h2>Top 10 Customers by Credit Utilization</h2>
+        <canvas id="creditChart"></canvas>
+      </div>
+      <div class="chart-box">
+        <h2>Top Product Categories</h2>
+        <canvas id="productChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Row 4 -->
+    <section class="chart-row">
+      <div class="chart-box">
+        <h2>Demographics (Gender-Based)</h2>
+        <canvas id="demographicsChart"></canvas>
+      </div>
+      <div class="chart-box">
+        <h2>Hourly Transaction Behavior</h2>
+        <canvas id="hourChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data sourced from PostgreSQL — rendered using Chart.js</p>
+  </footer>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
